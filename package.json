@@ -1,0 +1,53 @@
+{
+  "name": "korean-address-search",
+  "version": "1.0.0",
+  "description": "키워드로 도로명주소를 검색하는 Node.js 라이브러리 | Search Korean road-name addresses by keyword.",
+  "keywords": [
+    "korean",
+    "korea",
+    "address-search",
+    "road-name-address",
+    "postal-code",
+    "도로명주소",
+    "주소검색",
+    "우편번호",
+    "주소찾기",
+    "지번주소",
+    "주소입력",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/search_juso?utm_source=npm&utm_medium=lib&utm_campaign=korean-address-search",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-address-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-address-search/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
