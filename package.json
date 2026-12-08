@@ -1,6 +1,6 @@
 {
   "name": "korean-address-search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "키워드로 도로명주소를 검색하는 Node.js 라이브러리 | Search Korean road-name addresses by keyword.",
   "keywords": [
     "korean",
